@@ -197,6 +197,18 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
   title-link: "https://www.yorku.ca/events/bpm2026/program/main-track/",
 )
 
+#resume-entry(
+  title: [Soundness Is Not Security: Layered Verification of \ BPMN Collaborations with the Tamarin Prover],
+  location: "Eger, Hungary",
+  date: "Sep 2026",
+  description: [Tutorial (60 min) · Alpine Verification Meeting 2026 (AVM'26) · with Imre Kocsis],
+  title-link: "https://avm26.github.io/program.html",
+)
+
+#resume-item[
+  A tutorial for verification researchers on reading a BPMN collaboration as a security protocol. One process model is checked in Tamarin against six security properties under five channel models, from an ideal secure channel to a raw Dolev-Yao network. The take-home #link("https://github.com/ftsrg-bclab-tdk/avm-tamarin-tutorial-excercise")[exercise] is public.
+]
+
 // =============================================================================
 // SERVICE
 // =============================================================================

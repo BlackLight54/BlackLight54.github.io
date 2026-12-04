@@ -145,7 +145,7 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
 
 #resume-entry(
   title: [Trust No Pool: Formal Security Analysis of BPMN Collaborations],
-  location: "Toronto, Canada",
+  location: "Presenter · Toronto, Canada",
   date: "Sep–Oct 2026",
   description: [Farkas M., Kocsis I. · BPM 2026, main track (Foundations) · LNCS 16936, Springer, 2027 · pp. 111–127 · doi:10.1007/978-3-032-37777-7_9],
   title-link: "https://doi.org/10.1007/978-3-032-37777-7_9",
@@ -159,7 +159,7 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
 
 #resume-entry(
   title: [A Self-Orchestration Model for Business Collaborations \ with Verifiable Process History Credentials],
-  location: "Seville, Spain",
+  location: "Presenter · Seville, Spain",
   date: "Aug 2025",
   description: [Farkas M., Péter B.Z., Kocsis I. · BPM 2025 Forum · LNBIP 564, Springer · doi:10.1007/978-3-032-02929-4_4],
   title-link: "https://doi.org/10.1007/978-3-032-02929-4_4",
@@ -167,7 +167,7 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
 
 #resume-entry(
   title: [A Prolog-based Approach to Self-Evaluated, \ Declarative and Zero-Knowledge Verifiable Policies],
-  location: "Krakow, Poland",
+  location: "Presenter · Krakow, Poland",
   date: "Oct 2024",
   description: [Farkas M., Toldi B.Á., Péter B.Z., Kocsis I. · EuroCyberSec Workshop · MASCOTS 2024, IEEE],
   title-link: "https://ieeexplore.ieee.org/document/10786564",
@@ -175,7 +175,7 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
 
 #resume-entry(
   title: [Design Space Exploration of Verifiable Credential Schemas \ using Partial Graph Modeling],
-  location: "Szeged, Hungary",
+  location: "Presenter · Szeged, Hungary",
   date: "Jul 2024",
   description: [Farkas M., Péter B.Z., Kocsis I. · CS² · 14th Conference of PhD Students in Computer Science],
   title-link: "https://www.inf.u-szeged.hu/~cscs/pdf/cscs2024.pdf",

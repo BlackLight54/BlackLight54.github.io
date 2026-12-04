@@ -406,13 +406,13 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
   title: "Research supervisor · BME VIK Students' Scientific Conference (TDK)",
   location: "Budapest, Hungary",
   date: "Nov 2026",
-  description: "6 papers · 5 students · 4 sections · 2 first prizes · 2 OTDK nominations",
+  description: "6 papers · 5 students · 4 sections · 2 first prizes · 4 OTDK nominations",
   title-link: "https://tdk.bme.hu/conference/VIK/2026",
 )
 
 #resume-item[
   - Supervised six student research projects in parallel, from problem framing to the conference talk, with Dr. Imre Kocsis as co-advisor. Four of the six papers won first or second prize; the other two won reward prizes.
-  - Both first-prize papers were nominated to the National Scientific Students' Conference (OTDK). One was the only first prize awarded in the Cybersecurity section.
+  - The four first- and second-prize papers were all nominated to the National Scientific Students' Conference (OTDK). One of the first prizes was the only one awarded in the Cybersecurity section.
   - Second-largest supervision portfolio in the faculty: first-listed advisor on 6 of its 175 papers. No first-listed advisor supervised more first-prize papers.
   - Built shared infrastructure for the projects: a paper template with automated structure and citation checks, a code-repository template, and staged review rounds before submission.
   - Topics: issuance and revocation of verifiable credentials, information leakage in zero-knowledge circuits, Byzantine fault-tolerant time enforcement, and formal verification and zero-knowledge auditing of cross-organizational business processes.
@@ -443,14 +443,14 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
   "Retrospective Auditing of Cross-Organizational Processes with Zero-Knowledge Proofs",
   "Ádám Farkas", "Modeling and Simulation",
   "https://tdk.bme.hu/conference/VIK/2026/sessions/model/paper/Szervezetkozi-folyamatok-utolagos-auditja-nem",
-  "2nd prize",
+  "2nd prize · OTDK nominee",
 )
 
 #tdk-paper(
   "Automated Detection of Information Leakage in Overconstrained ZKP Circuits",
   "Gábor Koncz", "Cybersecurity",
   "https://tdk.bme.hu/conference/VIK/2026/sessions/kiber/paper/Informacioszivargas-automatikus-felismerese",
-  "2nd prize",
+  "2nd prize · OTDK nominee",
 )
 
 #tdk-paper(

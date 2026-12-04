@@ -57,6 +57,8 @@ Martin Farkas is a PhD student in the Critical Systems Research Group at the Bud
 
 The dissertation pursues three threads: (i) _cryptographically verifiable policy evaluation_, where rules can be checked without revealing the data they decide on; (ii) _decentralized, secure, dynamic, privacy-preserving business process collaborations_ where each participant proves correctness without a central coordinator; and (iii) _model-driven design tooling for novel decentralized trust solutions_.
 
+His BPM 2026 main-track paper, _Trust No Pool_, treats BPMN collaborations as security protocols and analyzes them in the Tamarin prover, with participants who may not follow the process. It was the runner-up for the conference's Best Student Paper Award.
+
 He also supervises student research on these problems. At the 2026 faculty Students' Scientific Conference, his five students presented six papers in four sections and won *two first prizes, two second prizes and two reward prizes*; both first-prize papers were nominated to the National Scientific Students' Conference (OTDK).
 
 // =============================================================================

@@ -472,6 +472,20 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 )
 
 #resume-entry(
+  title: "Thesis & project supervision (BME VIK)",
+  location: "Budapest, Hungary",
+  date: "2026 — Present",
+  description: "Two BSc theses · two MSc theses · one MSc internship",
+)
+
+#resume-item[
+  - Tibor Sinka, BSc thesis: _Decentralized verifiable credential revocation with an atomic test-and-set operation in cross-organizational settings_, an AnonCreds-compatible registry on Hyperledger Fabric.
+  - Csillag Kamilla Kocsis, BSc thesis: a verifiable data registry on the Scroll rollup, covering issuance, revocation and the status of dependent credentials.
+  - Gábor Koncz, MSc thesis: zero-knowledge evaluation of declarative policies in Halo2 and the analysis of constraints in proof circuits.
+  - Ferenc Smuk, MSc thesis: layered Tamarin models of consensus, registry and process execution for self-orchestrated collaborations. Also department advisor of his internship on Byzantine fault-tolerant time enforcement (Nov 2026 to Jan 2027).
+]
+
+#resume-entry(
   title: "Instructor · DigitalTech EDIH 2.0 cybersecurity training",
   location: "Budapest, Hungary",
   date: "Nov — Dec 2026",

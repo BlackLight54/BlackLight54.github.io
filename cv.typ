@@ -519,6 +519,17 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
 )
 
 #resume-entry(
+  title: "Instructor · professional training courses",
+  date: "2024 — 2025",
+  description: "EU SME4DD project · DigitalTech EDIH",
+)
+
+#resume-item[
+  - _Blockchain Technology for SMEs – Hyperledger Edition_ (SME4DD, Mar 2025): taught a four-hour online lab session on Hyperledger Fabric in a 24-hour, English-language course for staff of European SMEs.
+  - _The Future of Digital Identities_ (DigitalTech EDIH, Oct 2024): co-taught the course on decentralized identifiers, verifiable credentials, the EU Digital Identity Wallet and EBSI, with Dr. Imre Kocsis, Dr. Attila Klenik and Dr. László Gönczy.
+]
+
+#resume-entry(
   title: "Student mentoring",
   date: "2023 — Present",
   description: "BSc and MSc students · SSI, distributed systems, blockchain",

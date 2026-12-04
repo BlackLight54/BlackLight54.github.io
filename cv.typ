@@ -470,6 +470,19 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 )
 
 #resume-entry(
+  title: "Guest lecturer · BME VIK",
+  location: "Budapest, Hungary",
+  date: "Spring 2026",
+  description: "Three lectures in two courses · homework preparation and grading",
+)
+
+#resume-item[
+  - _Reliable Distributed and Decentralized Systems_: two lectures, on Kafka with KRaft and on privacy-preserving computation for engineers.
+  - _Blockchain Technologies and Applications_: one lecture on Self-Sovereign Identity, decentralized identifiers and verifiable credentials.
+  - Helped prepare and grade the homework of both courses.
+]
+
+#resume-entry(
   title: "BSc thesis & TDK supervision (BME VIK)",
   date: "2025",
   description: [_Cloud-ready, compositionally verifiable zero-knowledge evaluation of declarative policies_],

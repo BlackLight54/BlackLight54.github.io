@@ -493,16 +493,28 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
   - Helped prepare and grade the homework of both courses.
 ]
 
+// Placements, sections and advisors from the 2025 paper pages. The portal does
+// not publish OTDK nominations.
 #resume-entry(
-  title: "BSc thesis & TDK supervision (BME VIK)",
-  date: "2025",
-  description: [_Cloud-ready, compositionally verifiable zero-knowledge evaluation of declarative policies_],
+  title: "Research supervisor · BME VIK Students' Scientific Conference (TDK)",
+  location: "Budapest, Hungary",
+  date: "Nov 2025",
+  description: "2 papers · 2 students · 2 second prizes · 2 OTDK nominations",
+  title-link: "https://tdk.bme.hu/conference/VIK/2025",
 )
 
-#resume-entry(
-  title: "TDK supervision (BME VIK)",
-  date: "2025",
-  description: [_LLM-assisted creation and refinement of error propagation analysis models_],
+#tdk-paper(
+  "Cloud-ready, compositionally verifiable zero-knowledge evaluation of declarative policies",
+  "Gábor Koncz", "Intelligent Systems · with I. Kocsis · also BSc thesis supervisor",
+  "https://tdk.bme.hu/conference/VIK/2025/sessions/inteli/paper/Deklarativ-eljarasrendek-horizontalisan",
+  "2nd prize · OTDK nominee",
+)
+
+#tdk-paper(
+  "LLM-assisted creation and refinement of error propagation analysis models",
+  "Marcell Németh", "Systems Engineering · with I. Kocsis and B.Z. Péter",
+  "https://tdk.bme.hu/conference/VIK/2025/sessions/rendmod/paper/Hibaterjedesi-modellek-nagy-nyelvi-modellekkel",
+  "2nd prize · OTDK nominee",
 )
 
 #resume-entry(

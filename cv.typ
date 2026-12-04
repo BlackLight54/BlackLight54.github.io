@@ -146,6 +146,20 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 = Publications
 
 #resume-entry(
+  title: [Trust No Pool: Formal Security Analysis of BPMN Collaborations],
+  location: "Toronto, Canada",
+  date: "Sep–Oct 2026",
+  description: [Farkas M., Kocsis I. · BPM 2026, main track (Foundations) · LNCS 16936, Springer, 2027 · pp. 111–127 · doi:10.1007/978-3-032-37777-7_9],
+  title-link: "https://doi.org/10.1007/978-3-032-37777-7_9",
+)
+
+#resume-item[
+  - *Best Student Paper Award — Runner-up* · #link("https://www.yorku.ca/events/bpm2026/awards/")[BPM 2026]
+  - Formal security analysis of BPMN collaborations with potentially dishonest participants, using Tamarin to discover attacks or prove their absence across different execution platforms.
+  - Open artifact · the Tamarin theories and scripts that reproduce the paper's 20 verification configurations and six security lemmas · #link("https://doi.org/10.5281/zenodo.20273971")[doi:10.5281/zenodo.20273971]
+]
+
+#resume-entry(
   title: [A Self-Orchestration Model for Business Collaborations \ with Verifiable Process History Credentials],
   location: "Seville, Spain",
   date: "Aug 2025",
@@ -167,6 +181,20 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
   date: "Jul 2024",
   description: [Farkas M., Péter B.Z., Kocsis I. · CS² · 14th Conference of PhD Students in Computer Science],
   title-link: "https://www.inf.u-szeged.hu/~cscs/pdf/cscs2024.pdf",
+)
+
+// =============================================================================
+// TALKS & TUTORIALS
+// =============================================================================
+
+= Talks & Tutorials
+
+#resume-entry(
+  title: [Trust No Pool: Formal Security Analysis of BPMN Collaborations],
+  location: "Toronto, Canada",
+  date: "Sep 2026",
+  description: [Conference talk · BPM 2026, main track (Foundations) · session _Stochasticity & Security_],
+  title-link: "https://www.yorku.ca/events/bpm2026/program/main-track/",
 )
 
 // =============================================================================
@@ -195,6 +223,14 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 // =============================================================================
 
 = Awards & Honours
+
+#resume-entry(
+  title: "Best Student Paper Award — Runner-up",
+  location: "Toronto, Canada",
+  date: "2026",
+  description: [BPM 2026 · _Trust No Pool: Formal Security Analysis of BPMN Collaborations_ · with Imre Kocsis],
+  title-link: "https://www.yorku.ca/events/bpm2026/awards/",
+)
 
 #resume-entry(
   title: "3rd place — National Scientific Students' Conference (OTDK)",

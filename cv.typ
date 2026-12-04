@@ -149,7 +149,7 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
   title: [Trust No Pool: Formal Security Analysis of BPMN Collaborations],
   location: "Toronto, Canada",
   date: "Sep–Oct 2026",
-  description: [Farkas M., Kocsis I. · BPM 2026 (main track) · LNCS 16936, Springer, 2027 · pp. 111–127 · doi:10.1007/978-3-032-37777-7_9],
+  description: [Farkas M., Kocsis I. · BPM 2026, main track (Foundations) · LNCS 16936, Springer, 2027 · pp. 111–127 · doi:10.1007/978-3-032-37777-7_9],
   title-link: "https://doi.org/10.1007/978-3-032-37777-7_9",
 )
 

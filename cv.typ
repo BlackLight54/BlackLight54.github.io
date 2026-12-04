@@ -156,6 +156,7 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 #resume-item[
   - *Best Student Paper Award — Runner-up* · #link("https://www.yorku.ca/events/bpm2026/awards/")[BPM 2026]
   - Formal security analysis of BPMN collaborations with potentially dishonest participants, using Tamarin to discover attacks or prove their absence across different execution platforms.
+  - Open artifact · the Tamarin theories and scripts that reproduce the paper's 20 verification configurations and six security lemmas · #link("https://doi.org/10.5281/zenodo.20273971")[doi:10.5281/zenodo.20273971]
 ]
 
 #resume-entry(

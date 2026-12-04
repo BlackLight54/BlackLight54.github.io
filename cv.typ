@@ -83,10 +83,10 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 )
 
 #resume-item[
-  - Topic: #link("https://doktori.hu/doktori-kepzes/temakiirasok/267330/")[_Model-driven design of decentralized trust solutions_]
-  - Critical Systems Research Group (FTSRG)
   - Department of Artificial Intelligence and Systems Engineering (MIT)
+  - Critical Systems Research Group (FTSRG)
   - Supervisor: Dr. Imre Kocsis
+  - Topic: #link("https://doktori.hu/doktori-kepzes/temakiirasok/267330/")[_Model-driven design of decentralized trust solutions_]
 ]
 
 #resume-entry(

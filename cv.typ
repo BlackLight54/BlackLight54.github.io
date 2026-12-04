@@ -550,6 +550,14 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 = Conferences Attended
 
 #resume-entry(
+  title: "ISACA Conference 2026",
+  location: "Budapest, Hungary",
+  date: "Jun 2026",
+  description: [ISACA Budapest Chapter and Ludovika University of Public Service · cybersecurity],
+  title-link: "https://engage.isaca.org/budapestchapter/esemenyek/isacakonferencia2026",
+)
+
+#resume-entry(
   title: "BSidesBUD 2026",
   location: "Budapest, Hungary",
   date: "Apr 2026",

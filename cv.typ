@@ -222,6 +222,13 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
   title-link: "https://www.mit.bme.hu/en/research/minisymposium",
 )
 
+#resume-entry(
+  title: "Career seminar for high-school students",
+  location: "Győr, Hungary",
+  date: "Mar 2024",
+  description: [Outreach talk · Révai Miklós Gimnázium, my former secondary school],
+)
+
 // =============================================================================
 // SERVICE
 // =============================================================================

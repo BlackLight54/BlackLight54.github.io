@@ -57,6 +57,8 @@ Martin Farkas is a PhD student in the Critical Systems Research Group at the Bud
 
 The dissertation pursues three threads: (i) _cryptographically verifiable policy evaluation_, where rules can be checked without revealing the data they decide on; (ii) _decentralized, secure, dynamic, privacy-preserving business process collaborations_ where each participant proves correctness without a central coordinator; and (iii) _model-driven design tooling for novel decentralized trust solutions_.
 
+He also supervises student research on these problems. At the 2026 faculty Students' Scientific Conference, his five students presented six papers in four sections and won *two first prizes, two second prizes and two reward prizes*; both first-prize papers were nominated to the National Scientific Students' Conference (OTDK).
+
 // =============================================================================
 // RESEARCH INTERESTS
 // =============================================================================
@@ -346,6 +348,73 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 // =============================================================================
 
 = Teaching & Supervision
+
+// Faculty counts come from the public paper feed on 23 Nov 2026 (175 papers);
+// placements from the paper pages; OTDK nominations from the section juries.
+#resume-entry(
+  title: "Research supervisor · BME VIK Students' Scientific Conference (TDK)",
+  location: "Budapest, Hungary",
+  date: "Nov 2026",
+  description: "6 papers · 5 students · 4 sections · 2 first prizes · 2 OTDK nominations",
+  title-link: "https://tdk.bme.hu/conference/VIK/2026",
+)
+
+#resume-item[
+  - Supervised six student research projects in parallel, from problem framing to the conference talk, with Dr. Imre Kocsis as co-advisor. Four of the six papers won first or second prize; the other two won reward prizes.
+  - Both first-prize papers were nominated to the National Scientific Students' Conference (OTDK). One was the only first prize awarded in the Cybersecurity section.
+  - Second-largest supervision portfolio in the faculty: first-listed advisor on 6 of its 175 papers. No first-listed advisor supervised more first-prize papers.
+  - Built shared infrastructure for the projects: a paper template with automated structure and citation checks, a code-repository template, and staged review rounds before submission.
+  - Topics: issuance and revocation of verifiable credentials, information leakage in zero-knowledge circuits, Byzantine fault-tolerant time enforcement, and formal verification and zero-knowledge auditing of cross-organizational business processes.
+]
+
+#let tdk-paper(title, student, section, url, result) = resume-entry(
+  title: title,
+  title-link: url,
+  description: [#student · #section],
+  date: result,
+)
+
+#tdk-paper(
+  "Scalable Byzantine Fault-Tolerant Time Enforcement For Decentralized Business Collaborations",
+  "Ferenc Smuk", "Cybersecurity",
+  "https://tdk.bme.hu/conference/VIK/2026/sessions/kiber/paper/Skalazhato-bizanci-hibaturo-idokezeles",
+  "1st prize · OTDK nominee",
+)
+
+#tdk-paper(
+  "Bottom-Up Formal Verification Of Temporal Constraints In Self-Orchestrated Business Processes",
+  "Ferenc Smuk", "Modeling and Simulation",
+  "https://tdk.bme.hu/conference/VIK/2026/sessions/model/paper/a-2",
+  "1st prize · OTDK nominee",
+)
+
+#tdk-paper(
+  "Retrospective Auditing of Cross-Organizational Processes with Zero-Knowledge Proofs",
+  "Ádám Farkas", "Modeling and Simulation",
+  "https://tdk.bme.hu/conference/VIK/2026/sessions/model/paper/Szervezetkozi-folyamatok-utolagos-auditja-nem",
+  "2nd prize",
+)
+
+#tdk-paper(
+  "Automated Detection of Information Leakage in Overconstrained ZKP Circuits",
+  "Gábor Koncz", "Cybersecurity",
+  "https://tdk.bme.hu/conference/VIK/2026/sessions/kiber/paper/Informacioszivargas-automatikus-felismerese",
+  "2nd prize",
+)
+
+#tdk-paper(
+  "Decentralized verifiable credential revocation with atomic test-and-set for cross-organizational settings",
+  "Tibor Sinka", "Software",
+  "https://tdk.bme.hu/conference/VIK/2026/sessions/software/paper/Ellenorizheto-hitelesito-adatok-decentralizalt",
+  "Reward prize",
+)
+
+#tdk-paper(
+  "Joint anonymized issuance and revocation for complex verifiable credential chains",
+  "Csillag Kamilla Kocsis", "Networks",
+  "https://tdk.bme.hu/conference/VIK/2026/sessions/halo/paper/Joint-anonymized-issuance-and-revocation-for",
+  "Reward prize",
+)
 
 #resume-entry(
   title: "BSc thesis & TDK supervision (BME VIK)",

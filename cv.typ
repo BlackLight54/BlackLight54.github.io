@@ -470,6 +470,19 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 )
 
 #resume-entry(
+  title: "Instructor · DigitalTech EDIH 2.0 cybersecurity training",
+  location: "Budapest, Hungary",
+  date: "Nov — Dec 2026",
+  description: "Four half-day professional courses · with Dr. Imre Kocsis",
+  title-link: "https://digitaltechedih.hu/kepzesek",
+)
+
+#resume-item[
+  - Co-designed and taught a series that explains blockchain and digital identity through their security assumptions, threats and practical limits. It is aimed at IT and security leads of SMEs and public-sector organizations, and ran at BME with online participation.
+  - Two courses were new in 2026, on the cybersecurity of public blockchains and on smart contract quality assurance. The other two, on cross-organizational blockchains with Hyperledger Fabric and on EU identity wallets and Self-Sovereign Identity, were reworked from the group's earlier EDIH material.
+]
+
+#resume-entry(
   title: "Guest lecturer · BME VIK",
   location: "Budapest, Hungary",
   date: "Spring 2026",

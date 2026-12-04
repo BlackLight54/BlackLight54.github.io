@@ -209,6 +209,13 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
   A tutorial for verification researchers on reading a BPMN collaboration as a security protocol. One process model is checked in Tamarin against six security properties under five channel models, from an ideal secure channel to a raw Dolev-Yao network. The take-home #link("https://github.com/ftsrg-bclab-tdk/avm-tamarin-tutorial-excercise")[exercise] is public.
 ]
 
+#resume-entry(
+  title: "Introducing blockchain technologies to first-year students",
+  location: "Budapest, Hungary",
+  date: "Mar 2026",
+  description: [Outreach talk · first-year study group visit, BME VIK],
+)
+
 // =============================================================================
 // SERVICE
 // =============================================================================

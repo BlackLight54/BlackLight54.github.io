@@ -48,26 +48,22 @@
 // Footer override: see lang.toml patch in README
 
 // =============================================================================
-// ABOUT
+// RESEARCH
 // =============================================================================
 
-= About
+= Research
 
-Martin Farkas is a PhD student in the Critical Systems Research Group at the Budapest University of Technology and Economics, where he completed his MSc with honors in 2025. His research is on the *model-driven design of decentralized trust solutions*: applying formal modeling and verification techniques to digital identity systems built on Self-Sovereign Identity standards and Zero-Knowledge Proofs. The aim is to make trust assumptions in such systems explicit and machine-checkable, rather than implicit and audited after the fact.
+Model-driven design of decentralized trust solutions: formal modeling and verification applied to digital identity systems built on Self-Sovereign Identity standards and zero-knowledge proofs. The aim is to make the trust assumptions of such systems explicit and machine-checkable at design time. The dissertation has three parts.
 
-The dissertation pursues three threads: (i) _cryptographically verifiable policy evaluation_, where rules can be checked without revealing the data they decide on; (ii) _decentralized, secure, dynamic, privacy-preserving business process collaborations_ where each participant proves correctness without a central coordinator; and (iii) _model-driven design tooling for novel decentralized trust solutions_.
+#resume-item[
+  - _Cryptographically verifiable policy evaluation_, where rules are checked without revealing the data they decide on.
+  - _Decentralized, secure, dynamic and privacy-preserving business process collaborations_, where each participant proves correctness without a central coordinator.
+  - _Model-driven design tooling_ for new decentralized trust solutions.
+]
 
-His BPM 2026 main-track paper, _Trust No Pool_, treats BPMN collaborations as security protocols and analyzes them in the Tamarin prover, with participants who may not follow the process. It was the runner-up for the conference's Best Student Paper Award.
-
-He also supervises student research on these problems. At the 2026 faculty Students' Scientific Conference, his five students presented six papers in four sections and won *two first prizes, two second prizes and two reward prizes*; both first-prize papers were nominated to the National Scientific Students' Conference (OTDK).
-
-// =============================================================================
-// RESEARCH INTERESTS
-// =============================================================================
-
-= Research Interests
-
-Formal verification of decentralized trust systems · Self-Sovereign Identity (SSI) and Verifiable Credentials · Zero-Knowledge Proofs and privacy-preserving cryptographic protocols · Hyperledger Fabric and permissioned distributed ledgers · model-driven engineering for digital identity · business process modeling (BPMN) and security analysis.
+// Research interests: no label, set apart from the statement by size and small caps.
+#v(3pt)
+#text(size: 9pt, weight: "regular")[#smallcaps[Formal verification of decentralized trust systems · Self-Sovereign Identity and verifiable credentials · zero-knowledge proofs and privacy-preserving protocols · permissioned distributed ledgers (Hyperledger Fabric) · model-driven engineering for digital identity · security analysis of business processes (BPMN)]]
 
 // =============================================================================
 // EDUCATION

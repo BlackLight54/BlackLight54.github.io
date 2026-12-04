@@ -216,6 +216,14 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
   description: [Outreach talk · first-year study group visit, BME VIK],
 )
 
+#resume-entry(
+  title: [A Self-Orchestration Model for Business Collaborations \ with Verifiable Process History Credentials],
+  location: "Budapest, Hungary",
+  date: "Feb 2026",
+  description: [Talk · 33rd Doctoral Minisymposium, BME Department of AI and Systems Engineering],
+  title-link: "https://www.mit.bme.hu/en/research/minisymposium",
+)
+
 // =============================================================================
 // SERVICE
 // =============================================================================

@@ -574,6 +574,14 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 )
 
 #resume-entry(
+  title: "ARDENTS workshop",
+  location: "Budapest, Hungary",
+  date: "Mar 2026",
+  description: [Alliance for Dependable and Trustworthy Systems · workshop of BME research groups],
+  title-link: "https://www.bme.hu/en/news/260220/vme-vik-ardents-alliance-computer-systems-security-reliability",
+)
+
+#resume-entry(
   title: "Hacktivity 2025",
   location: "Budapest, Hungary",
   date: "2025",

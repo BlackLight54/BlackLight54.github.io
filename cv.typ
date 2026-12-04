@@ -184,6 +184,20 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 )
 
 // =============================================================================
+// TALKS & TUTORIALS
+// =============================================================================
+
+= Talks & Tutorials
+
+#resume-entry(
+  title: [Trust No Pool: Formal Security Analysis of BPMN Collaborations],
+  location: "Toronto, Canada",
+  date: "Sep 2026",
+  description: [Conference talk · BPM 2026, main track (Foundations) · session _Stochasticity & Security_],
+  title-link: "https://www.yorku.ca/events/bpm2026/program/main-track/",
+)
+
+// =============================================================================
 // SERVICE
 // =============================================================================
 

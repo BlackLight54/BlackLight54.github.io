@@ -260,6 +260,17 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 )
 
 #resume-entry(
+  title: "Doctoral Excellence Fellowship Programme (DKÖP)",
+  location: "Grant DKÖP-26-1-BME-9",
+  date: "2025 — 2027",
+  description: [Ministry of Culture and Innovation · National Research, Development and Innovation Fund · BME],
+)
+
+#resume-item[
+  National excellence fellowship (_Doktoranduszi Kiválósági Ösztöndíj Program_) that funds two years of the doctoral project _Model-driven design of decentralized trust solutions_, from September 2025 to August 2027.
+]
+
+#resume-entry(
   title: "3rd place — National Scientific Students' Conference (OTDK)",
   location: "Cybersecurity section",
   date: "Apr 2025",

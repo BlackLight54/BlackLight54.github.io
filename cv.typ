@@ -487,6 +487,18 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 = Selective Programs
 
 #resume-entry(
+  title: "Marktoberdorf Summer School 2026",
+  location: "Herrsching am Ammersee, Germany",
+  date: "Aug 2026",
+  description: "Engineering Secure and Dependable Software Systems",
+  title-link: "https://sites.google.com/view/marktoberdorf2026",
+)
+
+#resume-item[
+  Admitted for the second year running to the two-week international school of the Technical University of Munich and fortiss. Lecturers included Leonardo de Moura (Lean 4), Jasmin Blanchette (automated theorem proving), Mike Dodds (formal verification in industry), Alexander Pretschner (scenario-based testing of automated driving) and John Mitchell (attacks on LLM agent systems).
+]
+
+#resume-entry(
   title: "Marktoberdorf Summer School (MOD25)",
   location: "Marktoberdorf, Germany",
   date: "Aug 2025",

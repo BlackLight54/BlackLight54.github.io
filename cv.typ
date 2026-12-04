@@ -550,6 +550,14 @@ Formal verification of decentralized trust systems · Self-Sovereign Identity (S
 = Conferences Attended
 
 #resume-entry(
+  title: "E-Sign Day 2026",
+  location: "Budapest, Hungary",
+  date: "Jun 2026",
+  description: [Hungarian Electronic Signature Day · digital trust services · also attended in 2025],
+  title-link: "https://esignday.hu/esignday_eng.html",
+)
+
+#resume-entry(
   title: "ISACA Conference 2026",
   location: "Budapest, Hungary",
   date: "Jun 2026",

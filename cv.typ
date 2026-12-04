@@ -483,14 +483,15 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
 #resume-entry(
   title: "Guest lecturer · BME VIK",
   location: "Budapest, Hungary",
-  date: "Spring 2026",
-  description: "Three lectures in two courses · homework preparation and grading",
+  date: "2025 — 2026",
+  description: "Four lectures in three courses · homework preparation and grading",
 )
 
 #resume-item[
-  - _Reliable Distributed and Decentralized Systems_: two lectures, on Kafka with KRaft and on privacy-preserving computation for engineers.
-  - _Blockchain Technologies and Applications_: one lecture on Self-Sovereign Identity, decentralized identifiers and verifiable credentials.
-  - Helped prepare and grade the homework of both courses.
+  - _Reliable Distributed and Decentralized Systems_, spring 2026: two lectures, on Kafka with KRaft and on privacy-preserving computation for engineers.
+  - _Blockchain Technologies and Applications_, spring 2026: one lecture on Self-Sovereign Identity, decentralized identifiers and verifiable credentials.
+  - Helped prepare and grade the homework of both spring courses.
+  - _Automated Software Engineering_, fall 2025: one lecture on the blockchain lab's research, for about 50 students.
 ]
 
 // Placements, sections and advisors from the 2025 paper pages. The portal does

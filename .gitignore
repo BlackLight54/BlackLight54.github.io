@@ -1,2 +1,6 @@
 # Fonts downloaded by scripts/build.sh
 .cache/
+
+# Build output: CI builds and publishes the PDF, it is not committed
+CV_Martin_Farkas.pdf
+_site/

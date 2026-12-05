@@ -47,6 +47,17 @@ fetch_fonts font-awesome-7.0.0 \
   https://github.com/FortAwesome/Font-Awesome/releases/download/7.0.0/fontawesome-free-7.0.0-desktop.zip \
   '*/otfs/*.otf'
 
+fetch_fonts source-sans-3.052R \
+  a4ebbdea20b08ccbd7bf3665a9462454eefdd01d9a6307129d3b3d4672981074 \
+  https://github.com/adobe-fonts/source-sans/releases/download/3.052R/OTF-source-sans-3.052R.zip \
+  'OTF/*.otf'
+
+# Static instances only: Typst does not handle the variable font in the archive.
+fetch_fonts roboto-3.016 \
+  1653dbe12f248da8fb0b9920db7b9496cd677ed3981154f6f15285c8bd4e334f \
+  https://github.com/googlefonts/roboto-3-classic/releases/download/v3.016/Roboto_v3.016.zip \
+  'unhinted/static/Roboto-*.ttf'
+
 typst --version
 typst compile --ignore-system-fonts --font-path "$fonts" cv.typ "$out" 2>&1 | tee "$tmp/typst.log"
 

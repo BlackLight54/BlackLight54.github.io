@@ -534,6 +534,10 @@
   let contacts = {
     set box(height: 9pt)
     set text(size: 9pt, weight: "regular", style: "normal")
+    // Local edit: the document is justified, and justified line breaking
+    // spreads the contact items over more rows than they need. The header has
+    // a fixed height, so an extra row runs into the first section heading.
+    set par(justify: false)
 
     let items = __format_contact_items(author, item-inset: contact-items-inset)
     align(center, items.join(contact-items-separator))

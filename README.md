@@ -34,7 +34,7 @@ change, run the workflow by hand from the Actions tab.
 | `short_cv.txt` | The short biography. |
 | `index.html` | The landing page. |
 | `profile.jpg`, `icons/` | The photo and the three logos in the CV header. |
-| `vendor/modern-cv/` | The CV template, with two local edits. |
+| `vendor/modern-cv/` | The CV template, with three local edits. |
 | `scripts/build.sh` | The build. |
 | `.github/workflows/cv.yml` | Build and publishing in CI. |
 
@@ -42,10 +42,10 @@ change, run the workflow by hand from the Actions tab.
 
 - **Template.** [modern-cv](https://github.com/ptsouchlos/modern-cv) 0.10.0, MIT
   licensed. [`vendor/modern-cv/README.md`](vendor/modern-cv/README.md) lists the
-  two edits.
+  three edits.
 - **Logos.** The Clarivate, Scopus and dblp marks in `icons/` are the paths from
   [Simple Icons](https://simpleicons.org/) 16.39.0 (CC0), with the `viewBox`
   cropped to the mark. The logos are trademarks of their owners.
-- **Fonts.** Downloaded at build time and not stored here: Font Awesome Free
-  7.0.0 (SIL OFL 1.1) for the icons. The text is set in Libertinus Serif, which
-  is built into Typst.
+- **Fonts.** Downloaded at build time and not stored here: Source Sans 3
+  (3.052R) for the text, Roboto (3.016) for the name and Font Awesome Free
+  7.0.0 for the icons. All three are under the SIL Open Font License 1.1.

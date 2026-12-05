@@ -4,7 +4,7 @@
 // Martin Farkas — Academic CV (modern-cv)
 //
 // Build:  scripts/build.sh
-// The template is vendored with two local edits: see vendor/modern-cv/README.md
+// The template is vendored with local edits: see vendor/modern-cv/README.md
 // =============================================================================
 
 #show: resume.with(
@@ -43,11 +43,10 @@
   paper-size: "a4",
   profile-picture: image("profile.jpg"),
   contact-items-separator: h(12pt),
-  // The typeface the published CV has had so far. It used to be an accident:
-  // the template asks for Source Sans 3 and Roboto, and Typst fell back to its
-  // built-in serif on a machine that had neither.
-  font: "Libertinus Serif",
-  header-font: "Libertinus Serif",
+  // The template's own typefaces: Source Sans 3 for the text, Roboto for the
+  // name. Naming Source Sans 3 here drops the template's "Source Sans Pro"
+  // fallback, which the build would report as a missing font.
+  font: "Source Sans 3",
 )
 
 // =============================================================================

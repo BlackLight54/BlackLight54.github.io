@@ -15,6 +15,17 @@ pinned checksums and compiles with system fonts ignored, so the PDF comes out
 the same on every machine. It fails when Typst reports a warning, because
 Typst replaces a missing font silently otherwise.
 
+## Publishing
+
+The PDF is not committed. The [CV workflow](.github/workflows/cv.yml) builds it
+on every pull request and attaches it to the run, so a change can be read
+before it is merged. On `main` the workflow also publishes `index.html`,
+`short_cv.txt` and the PDF to GitHub Pages. The Pages source of the repository
+is set to "GitHub Actions" for this.
+
+The footer of the CV shows the month it was built in. To refresh it without a
+change, run the workflow by hand from the Actions tab.
+
 ## Files
 
 | Path | Contents |
@@ -25,6 +36,7 @@ Typst replaces a missing font silently otherwise.
 | `profile.jpg`, `icons/` | The photo and the three logos in the CV header. |
 | `vendor/modern-cv/` | The CV template, with two local edits. |
 | `scripts/build.sh` | The build. |
+| `.github/workflows/cv.yml` | Build and publishing in CI. |
 
 ## Third-party material
 

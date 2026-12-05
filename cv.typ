@@ -1,10 +1,10 @@
-#import "@preview/modern-cv:0.10.0": *
+#import "vendor/modern-cv/lib.typ": *
 
 // =============================================================================
 // Martin Farkas — Academic CV (modern-cv)
 //
-// Build:  typst compile cv.typ
-// Watch:  typst watch cv.typ
+// Build:  scripts/build.sh
+// The template is vendored with two local edits: see vendor/modern-cv/README.md
 // =============================================================================
 
 #show: resume.with(
@@ -43,9 +43,12 @@
   paper-size: "a4",
   profile-picture: image("profile.jpg"),
   contact-items-separator: h(12pt),
+  // The typeface the published CV has had so far. It used to be an accident:
+  // the template asks for Source Sans 3 and Roboto, and Typst fell back to its
+  // built-in serif on a machine that had neither.
+  font: "Libertinus Serif",
+  header-font: "Libertinus Serif",
 )
-
-// Footer override: see lang.toml patch in README
 
 // =============================================================================
 // RESEARCH

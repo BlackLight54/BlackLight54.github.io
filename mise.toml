@@ -1,0 +1,3 @@
+# The Typst version the CV is built with, locally and in CI.
+[tools]
+typst = "0.14.2"

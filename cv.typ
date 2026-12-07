@@ -401,7 +401,7 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
 
 = Teaching & Supervision
 
-// Faculty counts come from the public paper feed on 23 Nov 2026 (175 papers);
+// Faculty counts come from the public paper feed (175 papers), rechecked on 7 Dec 2026;
 // placements from the paper pages; OTDK nominations from the section juries.
 #resume-entry(
   title: "Research supervisor · BME VIK Students' Scientific Conference (TDK)",
@@ -414,7 +414,7 @@ Model-driven design of decentralized trust solutions: formal modeling and verifi
 #resume-item[
   - Supervised six student research projects in parallel, from problem framing to the conference talk, with Dr. Imre Kocsis as co-advisor. Four of the six papers won first or second prize; the other two won reward prizes.
   - The four first- and second-prize papers were all nominated to the National Scientific Students' Conference (OTDK). One of the first prizes was the only one awarded in the Cybersecurity section.
-  - Second-largest supervision portfolio in the faculty: first-listed advisor on 6 of its 175 papers. No first-listed advisor supervised more first-prize papers.
+  - First-listed advisor on 6 of the faculty's 175 papers, the second-largest number among first-listed advisors, and tied for the most first-prize papers among them.
   - Built shared infrastructure for the projects: a paper template with automated structure and citation checks, a code-repository template, and staged review rounds before submission.
   - Topics: issuance and revocation of verifiable credentials, information leakage in zero-knowledge circuits, Byzantine fault-tolerant time enforcement, and formal verification and zero-knowledge auditing of cross-organizational business processes.
 ]
